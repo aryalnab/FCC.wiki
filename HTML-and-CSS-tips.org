@@ -1,0 +1,9 @@
+- Its best practice to specify the content of the page like H1, P1..
+- <em> = emphasis 
+- <ul></ul> unordered list 
+- <br> Breaks the line into new line!
+- inside <ul> comes child task (<li>)
+- ol creats number 
+- There are 6 different heading available 
+- SEO -for keeping heading
+- <a href = "www.website.com"> Website name </a>
