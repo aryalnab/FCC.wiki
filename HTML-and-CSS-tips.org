@@ -1,3 +1,13 @@
+
+- Doctype to specify browser that we are using HTML.
+- Html tag 
+- <head>
+- <meta charset = "utf-8"/>
+- <title of the website></title>
+- Close head </head>
+
+--! ><body> Paragraph and heading here--...</body>
+- 
 - Its best practice to specify the content of the page like H1, P1..
 - <em> = emphasis 
 - <ul></ul> unordered list 
