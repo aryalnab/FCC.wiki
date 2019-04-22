@@ -1,32 +1,39 @@
- **GIT clone <url> **
-- Makes a copy of a repository 
-- Stores it on your computer 
-- A "fork" creates copy of someone else's repository
-**git diff**
-- Shows all the changes made 
-**Git add**
-- 
-**Git commit**
-<git commit -m "message">
-- saves the changes to repository as a new version( a "commit")
-- records a message
-< git commit -am "message"> - adds and commits in same step 
-**git status**
-tells the current status of the repository 
-**git push **
-- sends committed changes to remote repository 
-- More explicitly, could write git push origin master
-**git pull**
-- opposite of git push 
-- retrieves changes from remote repository 
-**merge conflicts**
-**Git log**
-- History of all the commits made
-**Git reset**
-- Go back to old version 
-<git reset --hard <commit>- our computer 
-<git reset --hard origin/master>
-**Branching**
-<git branch (branch_name)>
-switch branches = git checkout function 
-git checkout 
+ * **GIT clone <url> **
+* - Makes a copy of a repository 
+* - Stores it on your computer 
+* - A "fork" creates copy of someone else's repository
+* **git diff**
+* - Shows all the changes made 
+* **Git add**
+* - 
+* **Git commit**
+* <git commit -m "message">
+* - saves the changes to repository as a new version( a "commit")
+* - records a message
+* < git commit -am "message"> - adds and commits in same step 
+* **git status**
+* tells the current status of the repository 
+* **git push **
+* - sends committed changes to remote repository 
+* - More explicitly, could write git push origin master
+* **git pull**
+* - opposite of git push 
+* - retrieves changes from remote repository 
+* **merge conflicts**
+* **Git log**
+* - History of all the commits made
+* **Git reset**
+* - Go back to old version 
+* <git reset --hard <commit>- our computer 
+* <git reset --hard origin/master>
+* **Branching**
+* <git branch (branch_name)>
+* switch branches = git checkout function 
+* git checkout 
+GIT CODEACADEMY 
+* git init creates a new Git repository
+* git status inspects the contents of the working directory and staging area
+* git add adds files from the working directory to the staging area
+* git diff shows the difference between the working directory and the staging area
+* git commit permanently stores file changes from the staging area in the repository
+* git log shows a list of all previous commits
