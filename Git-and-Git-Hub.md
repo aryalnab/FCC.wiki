@@ -30,6 +30,7 @@
 * <git branch (branch_name)>
 * switch branches = git checkout function 
 * git checkout 
+
 GIT CODEACADEMY 
 * git init creates a new Git repository
 * git status inspects the contents of the working directory and staging area
