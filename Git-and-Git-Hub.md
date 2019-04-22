@@ -38,3 +38,7 @@ GIT CODEACADEMY
 * git diff shows the difference between the working directory and the staging area
 * git commit permanently stores file changes from the staging area in the repository
 * git log shows a list of all previous commits
+
+- git show HEAD (List the most recent git commit made) 
+- git checkout HEAD filename (will restore the file in your working directory to look exactly as it did when you last made a commit)
+- git add file-1 file-2 (adds two files in the staging area)
