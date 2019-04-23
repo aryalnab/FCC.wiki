@@ -42,3 +42,6 @@ GIT CODEACADEMY
 - git show HEAD (List the most recent git commit made) 
 - git checkout HEAD filename (will restore the file in your working directory to look exactly as it did when you last made a commit)
 - git add file-1 file-2 (adds two files in the staging area)
+- git checkout HEAD filename: Discards changes in the working directory.
+- git reset HEAD filename: Unstages file changes in the staging area.
+- git reset commit_SHA: Resets to a previous commit in your commit history.
